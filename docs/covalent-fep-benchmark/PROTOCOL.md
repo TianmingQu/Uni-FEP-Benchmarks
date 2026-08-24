@@ -18,7 +18,7 @@
 - Platform: `CUDA_MIXED`
 
 ## Analysis
-- MBAR per leg → ΔG
+- BAR per leg → ΔG
 - Binding relative free energy: ΔΔG = ΔG_complex − ΔG_solvated
 - Ligand absolute ΔG: weighted least-squares (MLE) on the edge graph with per-component gauge, then a global mean-shift to experimental ΔG (reports RMSE / R / Kendall τ)
 
