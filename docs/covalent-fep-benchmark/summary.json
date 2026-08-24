@@ -1,0 +1,62 @@
+[
+  {
+    "dir": "Covalent|hCatL|Bonatto2021",
+    "series": "bonatto",
+    "target": "hCatL",
+    "warhead": "nitrile",
+    "n": 8,
+    "n_edges": 6,
+    "pearson_R": "0.685",
+    "RMSE_kcal": "0.859",
+    "covalent_residue": "CYS25",
+    "doi": "10.1021/acs.jcim.1c00515"
+  },
+  {
+    "dir": "Covalent|hCatL|Lameira2019",
+    "series": "neq",
+    "target": "hCatL",
+    "warhead": "nitrile",
+    "n": 5,
+    "n_edges": 4,
+    "pearson_R": "0.901",
+    "RMSE_kcal": "0.397",
+    "covalent_residue": "CYS25",
+    "doi": "10.1039/c9cp04820k"
+  },
+  {
+    "dir": "Covalent|hCatL|Hardegger2011",
+    "series": "hardegger",
+    "target": "hCatL",
+    "warhead": "nitrile",
+    "n": 7,
+    "n_edges": 6,
+    "pearson_R": "-0.592",
+    "RMSE_kcal": "1.433",
+    "covalent_residue": "CYS25",
+    "doi": "10.1002/anie.201006781"
+  },
+  {
+    "dir": "Covalent|CAPN1|Chatterjee1996",
+    "series": "calpain",
+    "target": "CAPN1",
+    "warhead": "alpha-ketoamide",
+    "n": 7,
+    "n_edges": 6,
+    "pearson_R": "0.131",
+    "RMSE_kcal": "0.700",
+    "covalent_residue": "CYS115",
+    "doi": "10.1021/jm950541c"
+  },
+  {
+    "dir": "Covalent|CRUZAIN|Avelar2015",
+    "series": "cruzain",
+    "target": "CRUZAIN",
+    "warhead": "nitrile",
+    "n": 20,
+    "n_edges": 19,
+    "pearson_R": "0.654",
+    "RMSE_kcal": "0.856",
+    "covalent_residue": "CYS25",
+    "doi": "10.1371/journal.pntd.0003916"
+  }
+]

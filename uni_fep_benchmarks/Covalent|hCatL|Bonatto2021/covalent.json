@@ -1,0 +1,42 @@
+{
+  "source_series": "bonatto",
+  "title": "hCatL Bonatto (JCIM 2021)",
+  "target": "hCatL",
+  "pdb": "2XU1",
+  "doi": "10.1021/acs.jcim.1c00515",
+  "binding_mode": "reversible covalent",
+  "warhead": "nitrile",
+  "covalent_attachment": {
+    "residue": "CYS25",
+    "chain": "A",
+    "min_SG_dist_A": 0.55
+  },
+  "reference_ligand": "2a",
+  "n_ligands": 8,
+  "n_edges": 6,
+  "protocol": {
+    "engine": "Uni-FEP covalent RBFE",
+    "charge_method": "AM1-BCC (GAFF2)",
+    "protein_ff": "ff14SB (covalent Cys as CYX)",
+    "sampling_ns_per_leg": 5,
+    "skip_ns": 0.5,
+    "adaptive": false,
+    "rest2_strategy": "dummy-extend",
+    "atom_mapping": "covalent MCS (preserve_mcs) between posed adducts",
+    "reference_leg_solute": "capped cysteine model (ACE-CYX-NME)"
+  },
+  "dG_convention": "edge ddG -> per-ligand dG by MLE, then a single global mean-shift onto the experimental scale; fep_dG_std is the propagated BAR statistical error and EXCLUDES the shift",
+  "files": {
+    "upstream": [
+      "protein.pdb",
+      "ref_ligand.sdf",
+      "result_dG.csv",
+      "result_dG.png"
+    ],
+    "covalent_extension": [
+      "covalent.json",
+      "edges.csv",
+      "poses/"
+    ]
+  }
+}

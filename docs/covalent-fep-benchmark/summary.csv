@@ -1,0 +1,6 @@
+dir,series,target,warhead,n,n_edges,pearson_R,RMSE_kcal,covalent_residue,doi
+Covalent|hCatL|Bonatto2021,bonatto,hCatL,nitrile,8,6,0.685,0.859,CYS25,10.1021/acs.jcim.1c00515
+Covalent|hCatL|Lameira2019,neq,hCatL,nitrile,5,4,0.901,0.397,CYS25,10.1039/c9cp04820k
+Covalent|hCatL|Hardegger2011,hardegger,hCatL,nitrile,7,6,-0.592,1.433,CYS25,10.1002/anie.201006781
+Covalent|CAPN1|Chatterjee1996,calpain,CAPN1,alpha-ketoamide,7,6,0.131,0.700,CYS115,10.1021/jm950541c
+Covalent|CRUZAIN|Avelar2015,cruzain,CRUZAIN,nitrile,20,19,0.654,0.856,CYS25,10.1371/journal.pntd.0003916
