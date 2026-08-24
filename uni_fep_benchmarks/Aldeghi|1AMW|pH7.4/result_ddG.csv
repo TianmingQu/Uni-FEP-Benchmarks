@@ -1,0 +1,12 @@
+mutation,chain,resid,wt_aa,mut_aa,n_sites,mutation_class,exp_ddG (kcal/mol),fep_ddG (kcal/mol),fep_ddG_std (kcal/mol),n_replicas,num_lambda,protocol,status
+E88G,A,88,GLU,GLY,1,C,0.08,-0.11,,1,40,baseline,included
+E88G/N92L,A;A,88;92,GLU;ASN,GLY;LEU,2,C,0.68,0.48,,1,40,baseline,included
+K44R,A,44,LYS,ARG,1,A,0.23,0.12,0.35,3,16,baseline,included
+K44R/K98N,A;A,44;98,LYS;LYS,ARG;ASN,2,C,0.71,-0.39,0.28,3,40,baseline,included
+K98N,A,98,LYS,ASN,1,C,0.65,-0.61,0.19,3,40,baseline,included
+L89V,A,89,LEU,VAL,1,A,0.58,-0.27,0.02,3,16,baseline,included
+L89V/L93I,A;A,89;93,LEU;LEU,VAL;ILE,2,A,1.32,-0.67,0.47,3,16,pocket-heating,included
+L89V/L93I/V136M,A;A;A,89;93;136,LEU;LEU;VAL,VAL;ILE;MET,3,A,1.63,-0.65,0.17,3,16,pocket-heating,included
+L93I,A,93,LEU,ILE,1,A,0.53,0.34,0.10,3,16,baseline,included
+N92L,A,92,ASN,LEU,1,B,0.65,-0.18,0.19,3,24,baseline,included
+V136M,A,136,VAL,MET,1,A,1.22,0.86,0.15,3,16,baseline,included

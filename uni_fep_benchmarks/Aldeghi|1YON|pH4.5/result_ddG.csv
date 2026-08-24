@@ -1,0 +1,2 @@
+mutation,chain,resid,wt_aa,mut_aa,n_sites,mutation_class,exp_ddG (kcal/mol),fep_ddG (kcal/mol),fep_ddG_std (kcal/mol),n_replicas,num_lambda,protocol,status
+N98A,A,98,ASN,ALA,1,A,-0.31,1.50,0.16,3,16,baseline,included

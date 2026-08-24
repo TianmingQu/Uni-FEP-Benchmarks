@@ -1,0 +1,380 @@
+[
+ {
+  "name": "Aldeghi|1A4H|pH7.4",
+  "pdb": "1A4H",
+  "ph": "1A4H_7.4",
+  "n_all": 9,
+  "n_inc": 9,
+  "stat": {
+   "N": 9,
+   "RMSE": 1.116501556670359,
+   "R2": 0.0005354071534688701,
+   "tau": 0.1111111111111111
+  }
+ },
+ {
+  "name": "Aldeghi|1AMW|pH7.4",
+  "pdb": "1AMW",
+  "ph": "1AMW_7.4",
+  "n_all": 11,
+  "n_inc": 11,
+  "stat": {
+   "N": 11,
+   "RMSE": 1.112051114300825,
+   "R2": 0.0467504158477916,
+   "tau": -0.23636363636363636
+  }
+ },
+ {
+  "name": "Aldeghi|1DF8|pH7.0",
+  "pdb": "1DF8",
+  "ph": "1DF8_7.0",
+  "n_all": 1,
+  "n_inc": 0,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|1GZF|pH7.4",
+  "pdb": "1GZF",
+  "ph": "1GZF_7.4",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|1PWM|pH8.0",
+  "pdb": "1PWM",
+  "ph": "1PWM_8.0",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|1US0|pH8.0",
+  "pdb": "1US0",
+  "ph": "1US0_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|1YON|pH4.5",
+  "pdb": "1YON",
+  "ph": "1YON_4.5",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|1YON|pH7.7",
+  "pdb": "1YON",
+  "ph": "1YON_7.7",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2FGU|pH5.0",
+  "pdb": "2FGU",
+  "ph": "2FGU_5.0",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2II4|pH7.5",
+  "pdb": "2II4",
+  "ph": "2II4_7.5",
+  "n_all": 3,
+  "n_inc": 3,
+  "stat": {
+   "N": 3,
+   "RMSE": 0.9991842977771744,
+   "R2": 0.0811204859037785,
+   "tau": -0.33333333333333337
+  }
+ },
+ {
+  "name": "Aldeghi|2IKI|pH8.0",
+  "pdb": "2IKI",
+  "ph": "2IKI_8.0",
+  "n_all": 2,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2JBZ|pH8.0",
+  "pdb": "2JBZ",
+  "ph": "2JBZ_8.0",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2PD9|pH8.0",
+  "pdb": "2PD9",
+  "ph": "2PD9_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2PDG|pH8.0",
+  "pdb": "2PDG",
+  "ph": "2PDG_8.0",
+  "n_all": 4,
+  "n_inc": 3,
+  "stat": {
+   "N": 3,
+   "RMSE": 0.9398843691970576,
+   "R2": 0.8088286453789311,
+   "tau": 1.0
+  }
+ },
+ {
+  "name": "Aldeghi|2PDJ|pH8.0",
+  "pdb": "2PDJ",
+  "ph": "2PDJ_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2PDP|pH8.0",
+  "pdb": "2PDP",
+  "ph": "2PDP_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2PDQ|pH8.0",
+  "pdb": "2PDQ",
+  "ph": "2PDQ_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2PDU|pH8.0",
+  "pdb": "2PDU",
+  "ph": "2PDU_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2PQL|pH7.4",
+  "pdb": "2PQL",
+  "ph": "2PQL_7.4",
+  "n_all": 4,
+  "n_inc": 4,
+  "stat": {
+   "N": 4,
+   "RMSE": 1.2296038218658427,
+   "R2": 0.8207748977754378,
+   "tau": 0.6666666666666669
+  }
+ },
+ {
+  "name": "Aldeghi|2PZN|pH8.0",
+  "pdb": "2PZN",
+  "ph": "2PZN_8.0",
+  "n_all": 2,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2Q64|pH4.7",
+  "pdb": "2Q64",
+  "ph": "2Q64_4.7",
+  "n_all": 4,
+  "n_inc": 4,
+  "stat": {
+   "N": 4,
+   "RMSE": 0.6788523605294048,
+   "R2": 0.1991479480250112,
+   "tau": 0.18257418583505539
+  }
+ },
+ {
+  "name": "Aldeghi|2QEH|pH7.4",
+  "pdb": "2QEH",
+  "ph": "2QEH_7.4",
+  "n_all": 7,
+  "n_inc": 6,
+  "stat": {
+   "N": 6,
+   "RMSE": 1.332744177481149,
+   "R2": 0.864019410485067,
+   "tau": 0.8666666666666666
+  }
+ },
+ {
+  "name": "Aldeghi|2VWC|pH7.4",
+  "pdb": "2VWC",
+  "ph": "2VWC_7.4",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2WDS|pH8.0",
+  "pdb": "2WDS",
+  "ph": "2WDS_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2YGE|pH7.4",
+  "pdb": "2YGE",
+  "ph": "2YGE_7.4",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|2YGF|pH7.4",
+  "pdb": "2YGF",
+  "ph": "2YGF_7.4",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3AFK|pH7.4",
+  "pdb": "3AFK",
+  "ph": "3AFK_7.4",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3AQT|pH7.0",
+  "pdb": "3AQT",
+  "ph": "3AQT_7.0",
+  "n_all": 3,
+  "n_inc": 3,
+  "stat": {
+   "N": 3,
+   "RMSE": 1.1366723825188625,
+   "R2": 0.037785665425020876,
+   "tau": -0.33333333333333337
+  }
+ },
+ {
+  "name": "Aldeghi|3EEB|pH7.4",
+  "pdb": "3EEB",
+  "ph": "3EEB_7.4",
+  "n_all": 3,
+  "n_inc": 3,
+  "stat": {
+   "N": 3,
+   "RMSE": 1.3846279295172572,
+   "R2": 0.2126675418650025,
+   "tau": -0.33333333333333337
+  }
+ },
+ {
+  "name": "Aldeghi|3H2K|pH7.5",
+  "pdb": "3H2K",
+  "ph": "3H2K_7.5",
+  "n_all": 6,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3LD5|pH8.0",
+  "pdb": "3LD5",
+  "ph": "3LD5_8.0",
+  "n_all": 1,
+  "n_inc": 0,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3LEP|pH8.0",
+  "pdb": "3LEP",
+  "ph": "3LEP_8.0",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3LQG|pH8.0",
+  "pdb": "3LQG",
+  "ph": "3LQG_8.0",
+  "n_all": 1,
+  "n_inc": 0,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3LQL|pH8.0",
+  "pdb": "3LQL",
+  "ph": "3LQL_8.0",
+  "n_all": 1,
+  "n_inc": 0,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3LZ5|pH8.0",
+  "pdb": "3LZ5",
+  "ph": "3LZ5_8.0",
+  "n_all": 1,
+  "n_inc": 0,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3M3C|pH7.4",
+  "pdb": "3M3C",
+  "ph": "3M3C_7.4",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3M4H|pH8.0",
+  "pdb": "3M4H",
+  "ph": "3M4H_8.0",
+  "n_all": 1,
+  "n_inc": 0,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3RDQ|pH7.4",
+  "pdb": "3RDQ",
+  "ph": "3RDQ_7.4",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3UJ9|pH7.5",
+  "pdb": "3UJ9",
+  "ph": "3UJ9_7.5",
+  "n_all": 1,
+  "n_inc": 1,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3UJB|pH7.5",
+  "pdb": "3UJB",
+  "ph": "3UJB_7.5",
+  "n_all": 2,
+  "n_inc": 2,
+  "stat": {}
+ },
+ {
+  "name": "Aldeghi|3ZY2|pH7.5",
+  "pdb": "3ZY2",
+  "ph": "3ZY2_7.5",
+  "n_all": 7,
+  "n_inc": 7,
+  "stat": {
+   "N": 7,
+   "RMSE": 2.0584595655506064,
+   "R2": 0.48289777973846515,
+   "tau": 0.6190476190476191
+  }
+ }
+]

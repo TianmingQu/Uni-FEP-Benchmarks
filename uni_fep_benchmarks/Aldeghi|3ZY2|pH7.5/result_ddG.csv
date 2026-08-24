@@ -1,0 +1,8 @@
+mutation,chain,resid,wt_aa,mut_aa,n_sites,mutation_class,exp_ddG (kcal/mol),fep_ddG (kcal/mol),fep_ddG_std (kcal/mol),n_replicas,num_lambda,protocol,status
+D242A,A,242,ASP,ALA,1,C,-0.81,-0.68,0.15,3,40,baseline,included
+F261A,A,261,PHE,ALA,1,A,-0.63,-0.25,0.18,3,16,baseline,included
+F357A,A,357,PHE,ALA,1,A,2.57,3.71,0.32,3,16,pocket-heating,included
+N43A,A,43,ASN,ALA,1,A,-0.09,0.82,0.48,3,16,baseline,included
+R240K,A,240,ARG,LYS,1,A,3.06,4.54,1.28,3,16,baseline,included
+R40A,A,40,ARG,ALA,1,C,1.29,4.51,0.73,3,40,pocket-heating,included
+W245A,A,245,TRP,ALA,1,A,0.90,-2.95,1.18,3,24,pocket-heating+lambda,included

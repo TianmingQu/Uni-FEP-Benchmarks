@@ -1,0 +1,17 @@
+{
+ "pdb": "1YON",
+ "pH": "4.5",
+ "ligand": "APX_A",
+ "protein_source": "/vepfs/Baymax/tmq/work/protein-fep-aldeghi-bench/shared_cplx/1YON_4.5_v4/fixed_protein.dms",
+ "ligand_source": "/vepfs/Baymax/tmq/work/protein-fep-aldeghi-bench/shared/1YON_4.5/APX_A.dms",
+ "structure_repair": "ASN180/ASN184 amide flip; GLH256 carboxyl proton reoriented",
+ "code_repo": "git@git.dp.tech:smallmolecule/uni-fep.git",
+ "code_branch": "add-protein-covalent-fep",
+ "code_commit": "4262d73",
+ "code_local_patches": [
+  "feptools/protein_fep/workflow.py",
+  "unitop/alchem/alchem_merge.py",
+  "unitop/mutation/mutate_residue.py"
+ ],
+ "conda_env": "unifep-covalent"
+}

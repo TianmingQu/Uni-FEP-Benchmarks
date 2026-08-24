@@ -1,0 +1,10 @@
+mutation,chain,resid,wt_aa,mut_aa,n_sites,mutation_class,exp_ddG (kcal/mol),fep_ddG (kcal/mol),fep_ddG_std (kcal/mol),n_replicas,num_lambda,protocol,status
+E88G,A,88,GLU,GLY,1,C,-0.11,0.81,0.22,3,40,baseline,included
+K44R,A,44,LYS,ARG,1,A,0.24,-0.20,0.18,3,16,baseline,included
+K44R/K98N,A;A,44;98,LYS;LYS,ARG;ASN,2,C,0.66,-0.88,0.34,3,40,baseline,included
+K98N,A,98,LYS,ASN,1,C,-0.36,-0.87,0.26,3,40,baseline,included
+L89V,A,89,LEU,VAL,1,A,-0.95,0.29,0.14,3,16,baseline,included
+L89V/L93I,A;A,89;93,LEU;LEU,VAL;ILE,2,A,-0.52,0.70,0.59,3,16,baseline,included
+L93I,A,93,LEU,ILE,1,A,-0.74,0.58,0.26,3,16,baseline,included
+N92L,A,92,ASN,LEU,1,B,0.19,0.93,0.37,3,24,baseline,included
+V136M,A,136,VAL,MET,1,A,0.49,1.99,0.05,3,16,baseline,included

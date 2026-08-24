@@ -1,0 +1,17 @@
+{
+ "pdb": "2VWC",
+ "pH": "7.4",
+ "ligand": "BC2_A",
+ "protein_source": "/vepfs/Baymax/tmq/work/protein-fep-aldeghi-bench/shared_cplx/2VWC_7.4/fixed_protein.dms",
+ "ligand_source": "/vepfs/Baymax/tmq/work/protein-fep-aldeghi-bench/shared/2VWC_7.4/BC2_A.dms",
+ "structure_repair": null,
+ "code_repo": "git@git.dp.tech:smallmolecule/uni-fep.git",
+ "code_branch": "add-protein-covalent-fep",
+ "code_commit": "4262d73",
+ "code_local_patches": [
+  "feptools/protein_fep/workflow.py",
+  "unitop/alchem/alchem_merge.py",
+  "unitop/mutation/mutate_residue.py"
+ ],
+ "conda_env": "unifep-covalent"
+}

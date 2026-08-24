@@ -1,0 +1,4 @@
+mutation,chain,resid,wt_aa,mut_aa,n_sites,mutation_class,exp_ddG (kcal/mol),fep_ddG (kcal/mol),fep_ddG_std (kcal/mol),n_replicas,num_lambda,protocol,status
+D288A,A,288,ASP,ALA,1,C,0.85,0.06,0.58,3,40,baseline,included
+L293A,A,293,LEU,ALA,1,A,1.24,0.39,0.73,3,16,baseline,included
+R230G,A,230,ARG,GLY,1,C,1.32,0.04,,1,40,baseline,included

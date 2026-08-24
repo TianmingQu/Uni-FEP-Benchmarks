@@ -1,0 +1,5 @@
+mutation,chain,resid,wt_aa,mut_aa,n_sites,mutation_class,exp_ddG (kcal/mol),fep_ddG (kcal/mol),fep_ddG_std (kcal/mol),n_replicas,num_lambda,protocol,status
+E7L,A,7,GLU,LEU,1,C,1.76,0.98,0.66,3,40,baseline,included
+E7L/H35L,A;A,7;35,GLU;HIE,LEU;LEU,2,C,-1.10,-2.97,0.33,3,40,baseline,included
+H35L,A,35,HIS,LEU,1,A,-2.70,-2.57,0.93,3,24,baseline+lambda,included
+Y94L,A,94,TYR,LEU,1,A,2.09,3.48,1.37,3,16,baseline,included

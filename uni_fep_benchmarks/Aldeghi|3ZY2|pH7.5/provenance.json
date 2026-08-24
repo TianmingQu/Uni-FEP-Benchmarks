@@ -1,0 +1,17 @@
+{
+ "pdb": "3ZY2",
+ "pH": "7.5",
+ "ligand": "GDP_A",
+ "protein_source": "/vepfs/Baymax/tmq/work/protein-fep-aldeghi-bench/shared_cplx/3ZY2_7.5_argfix/fixed_protein.dms",
+ "ligand_source": "/vepfs/Baymax/tmq/work/protein-fep-aldeghi-bench/shared/3ZY2_7.5/GDP_A.dms",
+ "structure_repair": "ARG40 side chain reoriented (chi3 30 deg, chi4 90 deg)",
+ "code_repo": "git@git.dp.tech:smallmolecule/uni-fep.git",
+ "code_branch": "add-protein-covalent-fep",
+ "code_commit": "4262d73",
+ "code_local_patches": [
+  "feptools/protein_fep/workflow.py",
+  "unitop/alchem/alchem_merge.py",
+  "unitop/mutation/mutate_residue.py"
+ ],
+ "conda_env": "unifep-covalent"
+}
